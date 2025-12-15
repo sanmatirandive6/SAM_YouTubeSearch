@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-15T13:59:09Z" name="Test Suite for Buildout" finished-at="2025-12-15T14:00:43Z" duration-ms="93921">
+    <groups>
+    </groups>
+    <test started-at="2025-12-15T13:59:09Z" name="Test Cases for Buildout" finished-at="2025-12-15T14:00:43Z" duration-ms="93921">
+      <class name="demo.TestCases">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:demo.TestCases@76b1e9b8]" started-at="2025-12-15T19:29:09Z" name="startBrowser" finished-at="2025-12-15T19:29:18Z" duration-ms="9059" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testCase01()[pri:0, instance:demo.TestCases@76b1e9b8]" started-at="2025-12-15T19:29:18Z" name="testCase01" finished-at="2025-12-15T19:29:31Z" duration-ms="12776" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase01 -->
+        <test-method signature="testCase02()[pri:0, instance:demo.TestCases@76b1e9b8]" started-at="2025-12-15T19:29:31Z" name="testCase02" finished-at="2025-12-15T19:29:52Z" duration-ms="21029" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase02 -->
+        <test-method signature="testCase03()[pri:0, instance:demo.TestCases@76b1e9b8]" started-at="2025-12-15T19:29:52Z" name="testCase03" finished-at="2025-12-15T19:29:58Z" duration-ms="5586" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase03 -->
+        <test-method signature="testCase04()[pri:0, instance:demo.TestCases@76b1e9b8]" started-at="2025-12-15T19:29:58Z" name="testCase04" finished-at="2025-12-15T19:30:19Z" duration-ms="21393" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase04 -->
+        <test-method signature="testCase05(java.lang.String)[pri:0, instance:demo.TestCases@76b1e9b8]" started-at="2025-12-15T19:30:21Z" name="testCase05" data-provider="excelData" finished-at="2025-12-15T19:30:28Z" duration-ms="6793" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Movies]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase05 -->
+        <test-method signature="testCase05(java.lang.String)[pri:0, instance:demo.TestCases@76b1e9b8]" started-at="2025-12-15T19:30:28Z" name="testCase05" data-provider="excelData" finished-at="2025-12-15T19:30:34Z" duration-ms="6441" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Music]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase05 -->
+        <test-method signature="testCase05(java.lang.String)[pri:0, instance:demo.TestCases@76b1e9b8]" started-at="2025-12-15T19:30:34Z" name="testCase05" data-provider="excelData" finished-at="2025-12-15T19:30:40Z" duration-ms="5467" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Games]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase05 -->
+        <test-method is-config="true" signature="endTest()[pri:0, instance:demo.TestCases@76b1e9b8]" started-at="2025-12-15T19:30:40Z" name="endTest" finished-at="2025-12-15T19:30:43Z" duration-ms="3459" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endTest -->
+      </class> <!-- demo.TestCases -->
+    </test> <!-- Test Cases for Buildout -->
+  </suite> <!-- Test Suite for Buildout -->
+</testng-results>

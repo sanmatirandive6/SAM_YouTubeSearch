@@ -8,6 +8,7 @@ import java.io.DataInputStream;
 import java.io.FileInputStream;
 import java.io.InputStream;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
 
 public class ExcelReaderUtil {
@@ -36,7 +37,7 @@ public class ExcelReaderUtil {
             }
 
             workbook.close();
-            System.out.println("Here is the data: "+records.toString());
+            System.out.println("Here is the data: "+Arrays.deepToString(records.toArray()));
             return records.toArray(new Object[0][]);
 
         } catch (Exception e) {
